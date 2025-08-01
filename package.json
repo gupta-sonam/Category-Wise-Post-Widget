@@ -1,0 +1,19 @@
+{
+  "name": "category-wise-post-widget",
+  "version": "1.0.0",
+  "description": "Displays latest posts from selected category",
+  "author": "Sonam Gupta",
+  "license": "GPL-2.0-or-later",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "format": "wp-scripts format",
+    "lint:css": "wp-scripts lint-style",
+    "lint:js": "wp-scripts lint-js",
+    "packages-update": "wp-scripts packages-update"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^25.2.0"
+  }
+}

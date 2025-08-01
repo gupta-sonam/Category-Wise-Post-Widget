@@ -1,0 +1,25 @@
+.cwpw-posts {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cwpw-layout-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.cwpw-layout-grid .cwpw-post {
+    width: calc(50% - 10px);
+    box-sizing: border-box;
+}
+
+.cwpw-post-thumbnail img {
+    width: 250px;
+    height: 250px;
+}
+
+.cwpw-post-title {
+    font-size: 16px;
+    margin: 10px 0 5px;
+}

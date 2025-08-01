@@ -1,0 +1,16 @@
+{
+  "name": "cwpw/category-posts",
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "version": "0.1.0",
+  "category": "widgets",
+  "icon": "admin-post", 
+  "description": "Displays latest posts from selected category",
+  "supports": {
+    "html": false
+  },
+  "textdomain": "category-wise-post-widget",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style.css"
+}

@@ -1,0 +1,65 @@
+/**
+ * The following styles get applied inside the editor only.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.wp-block-create-block-. {
+	border: 1px dotted #f00;
+}
+/* Preview styling */
+.cwpw-block-preview {
+    padding: 15px;
+    border: 1px dashed #ccc;
+    background: #f9f9f9;
+}
+
+.cwpw-preview-meta {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+    font-size: 0.9em;
+    color: #555;
+    flex-wrap: wrap;
+}
+
+.cwpw-preview-meta span {
+    display: inline-flex;
+    align-items: center;
+}
+
+.cwpw-preview-posts {
+    display: grid;
+    gap: 15px;
+}
+
+.cwpw-layout-list {
+    grid-template-columns: 1fr;
+}
+
+.cwpw-layout-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+
+.cwpw-preview-post {
+    border: 1px solid #eee;
+    padding: 10px;
+    background: white;
+}
+
+.cwpw-preview-thumbnail {
+    height: 100px;
+    background: #eee;
+    margin-bottom: 10px;
+}
+
+.cwpw-preview-content h4 {
+    margin: 0 0 5px 0;
+    color: #1e1e1e;
+}
+
+.cwpw-preview-content p {
+    margin: 0;
+    font-size: 0.8em;
+    color: #666;
+}
